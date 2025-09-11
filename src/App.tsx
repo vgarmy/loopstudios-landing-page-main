@@ -2,6 +2,7 @@ import './App.css'
 import Hero from './components/hero'
 import Main from './components/main'
 import Creations from './components/creations'
+import Footer from './components/footer'
 
 
 function App() {
@@ -11,6 +12,7 @@ function App() {
      <Hero />
      <Main />
      <Creations />
+     <Footer />
      </>
   )
 }
