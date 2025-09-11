@@ -1,0 +1,24 @@
+.hero__nav-item {
+  position: relative;
+  display: inline-block;
+  color: var(--Grey);
+  padding-bottom: 7px; /* extra utrymme för linjen */
+  cursor: pointer;
+}
+
+.hero__nav-item::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 50%;
+  height: 2px;
+  background-color: white;
+  transform: translate(-50%, 5px);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.hero__nav-item:hover::after {
+  opacity: 1;
+}
