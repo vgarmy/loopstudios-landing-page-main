@@ -13,7 +13,7 @@ The designs were created to the following widths:
 
 ### Primary
 
-- White: hsl(0, 0%, 100%)
+- White: hsla(0, 18%, 92%, 1.00)
 - Black: hsl(0, 0%, 0%)
 - Grey 200: hsl(0, 0%, 85%)
 
