@@ -8,7 +8,7 @@ import Footer from './components/footer'
 function App() {
 
   return (
-    <main role="main">
+    <main>
       <Hero />
       <Main />
       <Creations />
