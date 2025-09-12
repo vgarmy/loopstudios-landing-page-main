@@ -26,3 +26,11 @@ html, body {
   overflow-x: hidden;
   background-color: var(--White);
 }
+
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
