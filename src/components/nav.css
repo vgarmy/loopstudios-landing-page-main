@@ -2,19 +2,19 @@
   position: relative;
   display: inline-block;
   color: var(--Grey);
-  padding-bottom: 7px; /* extra utrymme för linjen */
+  padding-block-end: 7px; /* ersätter padding-bottom */
   cursor: pointer;
 }
 
 .hero__nav-item::after {
   content: '';
   position: absolute;
-  left: 50%;
-  bottom: 0;
+  inset-block-end: 0; /* ersätter bottom: 0 */
+  inset-inline-start: 50%; /* ersätter left: 50% */
   width: 50%;
   height: 2px;
   background-color: white;
-  transform: translate(-50%, 5px);
+  transform: translateX(-50%) translateY(5px); /* justerar transform */
   opacity: 0;
   transition: opacity 0.3s ease;
 }
