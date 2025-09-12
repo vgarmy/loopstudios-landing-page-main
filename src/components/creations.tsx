@@ -27,7 +27,6 @@ function Creations() {
 
             <section
                 className="creations__boxes px-4 md:px-0 max-w-[1140px] w-full mx-auto flex flex-col md:flex-row flex-wrap gap-y-5 justify-between mt-[100px]"
-                role="region"
                 aria-label="Our creations carousel"
                 tabIndex={0}
             >
