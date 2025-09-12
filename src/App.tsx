@@ -8,12 +8,12 @@ import Footer from './components/footer'
 function App() {
 
   return (
-    <html lang="en">
+    <main role="main">
       <Hero />
       <Main />
       <Creations />
       <Footer />
-    </html>
+    </main>
   )
 }
 
