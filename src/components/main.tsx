@@ -9,7 +9,7 @@ function Main() {
                 <div className="content__content-image md:w-[760px] md:h-[500px] w-1/1 md:px-0 px-4">
                     <picture>
                         <source
-                            media="(max-width: 768px)"
+                            media="(min-width:  51.13em)"
                             srcSet={InteractiveMobil}
                         />
                         <img

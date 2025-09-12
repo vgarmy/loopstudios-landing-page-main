@@ -9,7 +9,7 @@
 .bg-image-7 { background-image: url('../../images/desktop/image-fisheye.jpg'); }
 
 /* Mobile styles */
-@media (max-width: 767px) {
+@media (min-width: 51.13em) {
   .bg-image-0 { background-image: url('../../images/mobile/image-deep-earth.jpg'); }
   .bg-image-1 { background-image: url('../../images/mobile/image-night-arcade.jpg'); }
   .bg-image-2 { background-image: url('../../images/mobile/image-soccer-team.jpg'); }
