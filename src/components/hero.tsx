@@ -4,7 +4,7 @@ import Nav from './nav'
 function Hero() {
 
   return (
-    <header className="hero w-full bg-cover bg-center" role="main">
+    <header className="hero w-full bg-cover bg-center">
       <div className="hero__content max-w-[1140px] w-full mx-auto pt-10 flex flex-col justify-between h-[605px]">
 
         <Nav />

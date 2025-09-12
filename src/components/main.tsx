@@ -4,7 +4,7 @@ import InteractiveMobil from '../../images/mobile/image-interactive.jpg';
 
 function Main() {
     return (
-        <section className="content w-full bg-center">
+        <main className="content w-full bg-center">
             <div className="content__content max-w-[1140px] w-full mx-auto py-[50px] md:py-[150px]">
                 <div className="content__content-image md:w-[760px] md:h-[500px] w-1/1 md:px-0 px-4">
                     <picture>
@@ -27,7 +27,7 @@ function Main() {
                         to their brand.</p>
                 </div>
             </div>
-        </section>
+        </main>
     );
 }
 
