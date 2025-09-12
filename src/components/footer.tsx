@@ -7,7 +7,7 @@ import twitter from '../../images/icon-twitter.svg';
 
 function Footer() {
     return (
-<section className="footer w-full bg-center bg-[var(--Black)]">
+<footer className="footer w-full bg-center bg-[var(--Black)]">
   <div className="footer__content max-w-[1140px] w-full mx-auto py-[50px] flex flex-col gap-8">
     <div className="footer__top flex flex-col md:flex-row justify-between items-center md:items-start w-full">
       {/* Vänster kolumn */}
@@ -40,7 +40,7 @@ function Footer() {
       </div>
     </div>
   </div>
-</section>
+</footer>
 
 
     );
