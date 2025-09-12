@@ -63,10 +63,10 @@ function Creations() {
                     return (
                         <div
                             key={index}
-                            className="relative h-[200px] md:h-[450px] md:w-[calc(25%-1rem)] bg-cover bg-center flex items-end p-6 text-white"
+                            className="relative h-[200px] md:h-[450px] md:w-[calc(25%-1rem)] bg-cover bg-center flex items-end p-6 text-white hover:text-[var(--Black)] after:content-[''] after:absolute after:inset-0 after:bg-white after:opacity-0 hover:after:opacity-80 after:transition after:duration-300 cursor-pointer"
                             style={{ backgroundImage: `url(${image})` }}
                         >
-                            <h4 className="text-3xl md:text-[2em] w-1/2 md:w-3/4 uppercase font-bold [font-family:var(--second-font)]">
+                            <h4 className="relative z-10 text-3xl md:text-[2em] w-1/2 md:w-3/4 uppercase font-bold [font-family:var(--second-font)]">
                                 {item.title}
                             </h4>
                         </div>
