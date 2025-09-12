@@ -29,8 +29,9 @@ html, body {
 
 
 @media (prefers-reduced-motion: reduce) {
-  * {
-    transition: none;
+  /* Disable or reduce animations */
+  .element {
     animation: none;
+    transition: none;
   }
 }
