@@ -16,6 +16,7 @@ function Nav() {
 
           {/* Hamburger */}
           <button
+            type="button"
             className="md:hidden text-white text-3xl z-50"
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Toggle menu"
